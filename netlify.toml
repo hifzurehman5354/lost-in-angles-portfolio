@@ -1,0 +1,7 @@
+[build]
+command = "pnpm --filter @workspace/lost-in-angles build"
+publish = "artifacts/lost-in-angles/dist/public"
+
+[build.environment]
+BASE_PATH = "/"
+PORT = "8888"
